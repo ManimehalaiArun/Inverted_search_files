@@ -1,0 +1,19 @@
+#[7] word is [hi]: file_count: 2 : f3.txt : 1 
+: f1.txt : 1 
+
+#[7] word is [hello]: file_count: 1 : f2.txt : 1 
+
+#[7] word is [happy]: file_count: 1 : f3.txt : 1 
+
+#[8] word is [its]: file_count: 1 : f2.txt : 1 
+
+#[12] word is [me]: file_count: 1 : f2.txt : 1 
+
+#[18] word is [see]: file_count: 1 : f3.txt : 1 
+
+#[19] word is [to]: file_count: 1 : f3.txt : 1 
+
+#[24] word is [you]: file_count: 1 : f3.txt : 1 
+
+#[26] word is [123]: file_count: 1 : f1.txt : 1 
+
